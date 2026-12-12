@@ -24,7 +24,7 @@ try {
     Set-Location -LiteralPath $ProjectRoot
     $pythonExe = Join-Path $ProjectRoot '.venv\Scripts\python.exe'
     $tunnelExe = Join-Path $ProjectRoot 'tunnel-client\tunnel-client.exe'
-    foreach ($path in @($pythonExe, $tunnelExe,
+    foreach ($path in @($pythonExe, $tunnStart-Process -FilePath (Get-Command python).Source -ArgumentList '-m','qc_service.service' -WorkingDirectory 'C:\NM\QBAccountingQC'elExe,
                         (Join-Path $ProjectRoot 'qc_service\service.py'),
                         (Join-Path $ProjectRoot 'qc_service\explorer_mcp.py'))) {
         if (-not (Test-Path -LiteralPath $path -PathType Leaf)) {

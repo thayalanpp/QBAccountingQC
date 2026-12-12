@@ -11,3 +11,10 @@ __pycache__/
 *.local.ps1.*
 
 tunnel-client/
+Claude outputs/
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.iif
+.pytest_cache/
